@@ -1,0 +1,105 @@
+{
+  "schema_version": 1,
+  "mode": "endpoint",
+  "startup_s": null,
+  "ready_wait_s": null,
+  "load_s": null,
+  "latency_s": [
+    6.6692,
+    5.3812,
+    2.3897,
+    3.3468,
+    2.6463,
+    2.2016,
+    2.4098,
+    3.2659,
+    3.3511,
+    2.5134
+  ],
+  "billable_s": null,
+  "billing_basis": "unavailable",
+  "config": {
+    "model": "Efficient-Large-Model/Sana_1600M_1024px_diffusers",
+    "prompt": "A futuristic AI-powered sustainable smart city, intelligent transportation, green skyscrapers, autonomous vehicles, renewable energy, cinematic lighting, detailed digital illustration, no text",
+    "seeds": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+    ],
+    "params": {
+      "width": 512,
+      "height": 512,
+      "num_inference_steps": 20,
+      "guidance_scale": 4.5,
+      "negative_prompt": ""
+    }
+  },
+  "env": {
+    "driver": null,
+    "cuda": null,
+    "torch": null,
+    "diffusers": null,
+    "peak_vram_gb": null,
+    "gpu": "L40S"
+  },
+  "assets": [
+    {
+      "file": "asset-000.png",
+      "bytes": 480984,
+      "sha256": "ebcca8e5bf726926c5625d8c0d588df313f272758f23639b4d78897c8231eddd"
+    },
+    {
+      "file": "asset-001.png",
+      "bytes": 521214,
+      "sha256": "69893cbbb4c5e85331c994c541634b4dd2b9085c8d5285a0ca7aa654a1a6efb0"
+    },
+    {
+      "file": "asset-002.png",
+      "bytes": 499239,
+      "sha256": "5dba1bd75e53a9988738153aa35a23988349f98542cab1cdb1d6e8a3a4009a09"
+    },
+    {
+      "file": "asset-003.png",
+      "bytes": 495914,
+      "sha256": "af9f1f28e9d74e12d7df3203f563edb818b7fd6c0457ca082a60811175ac90b9"
+    },
+    {
+      "file": "asset-004.png",
+      "bytes": 516544,
+      "sha256": "d8e79028f0e87acc2a0c376ee90ac7c7e7b626b26359486a055d2cf029aa5f70"
+    },
+    {
+      "file": "asset-005.png",
+      "bytes": 535367,
+      "sha256": "1fed223d360c48c5bfdf2165f1b352bd2bf0b448d783c05ea921aad6062fb559"
+    },
+    {
+      "file": "asset-006.png",
+      "bytes": 496597,
+      "sha256": "153c71355dccbb5c59c4d44acd328b84981449377d385d3ec025b3171f1f6fde"
+    },
+    {
+      "file": "asset-007.png",
+      "bytes": 517262,
+      "sha256": "6e2fed66e3edca530ff118a8b03590752f2c8fe7b2696f7c549bc9f9fe5d687e"
+    },
+    {
+      "file": "asset-008.png",
+      "bytes": 476357,
+      "sha256": "6d19b0ea0b6aa52adf72cf3c50dc044df6cbab1c3d24bb763ba1f94d5d065b46"
+    },
+    {
+      "file": "asset-009.png",
+      "bytes": 533250,
+      "sha256": "cd167a6dddcf294c56f64cc81f29daab87f98b585a110a892cf7b56f11b5e188"
+    }
+  ],
+  "status": "completed"
+}

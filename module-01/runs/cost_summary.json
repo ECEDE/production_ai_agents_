@@ -1,0 +1,18 @@
+{
+    "gpu": "NVIDIA L40S",
+    "pricing_type": "preemptible",
+    "region": "eu-north1",
+    "gpu_hourly_usd": 0.65,
+    "image_count": 10,
+    "total_generation_s": 34.175,
+    "mean_latency_s": 3.4175,
+    "median_latency_s": 2.9561,
+    "cost_10_images_usd": 0.006170486111111111,
+    "cost_per_image_usd": 0.0006170486111111112,
+    "projected_cost_1000_usd": 0.6170486111111111,
+    "projected_time_1000_min": 56.958333333333336,
+    "gpu_savings_pct": 51.85185185185186,
+    "startup_s": null,
+    "model_loading_s": null,
+    "cost_scope": "GPU-only generation estimate"
+}
