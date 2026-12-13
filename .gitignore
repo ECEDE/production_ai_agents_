@@ -3,3 +3,12 @@
 .ipynb_checkpoints/
 __pycache__/
 .DS_Store
+
+# Module 2 secrets
+.env
+.env.*
+!.env.example
+**/.ipynb_checkpoints/
+**/__pycache__/
+*.pem
+*.key
